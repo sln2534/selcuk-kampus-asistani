@@ -154,6 +154,38 @@
       "eposta": "ardek@selcuk.edu.tr",
       "web": "https://ardek.selcuk.edu.tr/iletisim",
       "konum": "Alaeddin Keykubat Kampüsü, Akademi Mah., Yahya Kemal Beyatlı Cd. No:367, Selçuklu/Konya"
+    },
+    {
+      "ad": "Selçuk Üniversitesi Rektörlüğü",
+      "anahtar_kelimeler": [
+        "rektörlük",
+        "rektörlük binası",
+        "rektörlük nerede",
+        "rektörlük telefonu",
+        "rektörlük iletişim",
+        "rektörlük adresi",
+        "rektörlük santral"
+      ],
+      "telefon": "0332 223 80 00 / 0332 223 80 01",
+      "eposta": "info@selcuk.edu.tr",
+      "web": "https://rektorluk.selcuk.edu.tr/",
+      "konum": "Alaeddin Keykubat Yerleşkesi, Akademi Mah. Yeni İstanbul Cad. No:369, 42130 Selçuklu/Konya. Öğrenci deneyimine göre Mühendislik tramvay durağından inilir; Kampüs Camii'nin ilerisinde, Merve Mercan Parkı'na bakar."
+    },
+    {
+      "ad": "Öğrenci Toplulukları Koordinatörlüğü",
+      "anahtar_kelimeler": [
+        "öğrenci toplulukları koordinatörlüğü",
+        "topluluk koordinatörlüğü",
+        "öğrenci topluluğuna üyelik",
+        "topluluk başvurusu",
+        "kulüp üyeliği",
+        "topluluk listesi",
+        "öğrenci topluluğu kurmak"
+      ],
+      "telefon": "0332 223 30 66",
+      "eposta": "topluluklar@selcuk.edu.tr",
+      "web": "https://selcuk.edu.tr/birim/personel/5462/1",
+      "konum": "Alaeddin Keykubat Yerleşkesi, Sultan Alparslan Kültür Merkezi, Selçuklu/Konya. Öğrenci deneyimine göre Tıp Fakültesi tramvay durağına yakın, Enstitüler Binası'nın yanındadır."
     }
   ]
 }
