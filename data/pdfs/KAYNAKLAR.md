@@ -17,7 +17,9 @@ Bu dosya, SELBot projesinde kullanılan resmî belgelerin, çevrim içi bilgi ka
 - **Kaynak:** Selçuk Üniversitesi
 - **Bağlantı:** https://webadmin.selcuk.edu.tr/uploads/Contents/ilgin_myo/duyuruO/81356/2026-2027%20%20%28AKADEMIK%20TAKVIM%29_29072026142828.pdf
 - **İndirme tarihi:** 18.11.2026
-- **İçerik:** Güz ve bahar yarıyılı ders başlangıçları, kayıt yenileme, ara sınav, final ve bütünleme tarihleri.
+- **İçerik:** Güz ve bahar yarıyılı ders başlangıçları, kayıt yenileme, ara sınav, final ve bütünleme tarihleri ile notların sisteme giriş son tarihleri.
+- **Veri dosyası:** `../takvim.json`
+- **30.11.2026 güncellemesi:** Mevcut sınav notu giriş tarihlerinin alternatif sorgu anahtar kelimeleri genişletilmiştir; tarihler değiştirilmemiştir.
 
 ## Akademik Yönergeler ve Öğrenci Belgeleri
 
@@ -117,8 +119,9 @@ Bu dosya, SELBot projesinde kullanılan resmî belgelerin, çevrim içi bilgi ka
 
 - **Dosya:** `ogrenci_deneyimi_ve_kampus_rehberi.pdf`
 - **Kaynak:** Selçuk Üniversitesi öğrencilerinin deneyimleri ve proje ekibinin derlediği bilgiler.
-- **Güncelleme tarihi:** 27.11.2026
+- **Güncelleme tarihi:** 30.11.2026
 - **İçerik:** Kampüs ulaşımı, ring seferleri, tramvay, yemekhane rezervasyonu, kütüphaneler, kampüs camii, sosyal alanlar, alışveriş, barınma, sağlık, öğrenci işlemleri ve SUTİS.
+- **30.11.2026 güncellemesi:** Kampüs içi tramvay durakları, ücretsiz ulaşım, ATM konumları, rektörlük, fakülte ve kütüphane konumları, Gökkuşağı AVM, Keykubad Köşkü, Sultan Alparslan Kültür Merkezi, Harçlık Avans ve etkinlik bilgileri.
 - **Kaynak türü:** Öğrenci deneyimi ve destekleyici resmî web kaynakları.
 - **Not:** Öğrenci deneyimine dayalı bilgiler resmî üniversite duyurusu niteliğinde değildir. Saatler, hizmetler ve uygulamalar zaman içerisinde değişebilir.
 
@@ -138,6 +141,8 @@ Bu dosya, SELBot projesinde kullanılan resmî belgelerin, çevrim içi bilgi ka
 - **Bağlantı:** https://atus.konya.bel.tr/
 - **Açıklama:** Tramvay ve otobüs güzergâhları, duraklar ve sefer bilgileri.
 - **Not:** Kampüs içi ring saatleri ve güzergâhları öğrenci deneyimine dayanmaktadır. Güncel resmî ring tarifesi ayrıca doğrulanmamıştır.
+
+- **Ek öğrenci deneyimi (30.11.2026):** Kampüs Giriş, Tıp Fakültesi, Mühendislik, Fen-Edebiyat ve Hukuk durakları arasındaki ücretsiz kampüs içi tramvay kullanımı ve kart okutma gerekmemesi öğrenci aktarımına dayanmaktadır. Duraklara yakın yapılar da öğrenci gözlemlerinden derlenmiştir.
 
 ### Kütüphane ve Çalışma Alanları
 
@@ -174,6 +179,24 @@ Bu dosya, SELBot projesinde kullanılan resmî belgelerin, çevrim içi bilgi ka
 - **Başvuru sonucu sorgulama:** https://www.turkiye.gov.tr/gsb-yurt-basvuru-sonucu-sorgulama
 - **Açıklama:** KYK yurt başvurularının yapılması ve başvuru sonuçlarının takip edilmesi.
 
+### Kampüs Sosyal Alanları ve ATM Konumları
+
+- **Kaynak:** Proje ekibinin 30.11.2026 tarihli öğrenci aktarımı.
+- **İçerik:** Kampüste banka şubesi bulunmaması, ATM bankaları ve konumları, Gökkuşağı AVM'nin yıkılması, Keykubad Köşkü ve Sultan Alparslan Kültür Merkezi çevresindeki hizmetler.
+- **Not:** İşletmelerin tam listesi ve güncel çalışma saatleri doğrulanmamıştır.
+
+### KYK Harçlık Avans
+
+- **Başvuru ve koşullar için kurum:** Ziraat Bankası, https://www.ziraatbank.com.tr/
+- **İçerik:** Harçlık Avans ile alışveriş ve kullanılan tutarın sonraki burs/kredi ödemesinden karşılanması.
+- **Not:** Öğrenci aktarımı esas alınmıştır; güncel ürün koşulları, limit ve uygunluk bankadan teyit edilmelidir. Bu güncellemede ürün sayfası ayrıca doğrulanmamıştır.
+
+### Kampüs Etkinlikleri
+
+- **Kaynak:** Selçuk Üniversitesi, https://selcuk.edu.tr/ ve Öğrenci Toplulukları Koordinatörlüğü yönergesi (yukarıda).
+- **İçerik:** Üniversite ve öğrenci topluluklarının duyuruları üzerinden etkinlik takibi.
+- **Not:** Etkinlik tarihleri ve katılım koşulları güncel duyurulardan kontrol edilmelidir.
+
 ### SUTİS
 
 - **Resmî web sitesi:** https://sutis.selcuk.edu.tr/
@@ -189,6 +212,16 @@ Bu dosya, SELBot projesinde kullanılan resmî belgelerin, çevrim içi bilgi ka
 
 ---
 
+## İdari Birim Rehberi
+
+- **Dosya:** `../birimler.json`
+- **30.11.2026 güncellemesi:** Rektörlük ve Öğrenci Toplulukları Koordinatörlüğü kayıtları eklenmiştir.
+- **Rektörlük bağlantısı:** https://rektorluk.selcuk.edu.tr/
+- **Koordinatörlük bağlantısı:** https://selcuk.edu.tr/birim/personel/5462/1
+- **Not:** Bağlantılar güncellenen JSON dosyasından aktarılmıştır; iletişim bilgileri ve bağlantılar bu kaynak dosyası düzenlemesinde yeniden çevrim içi doğrulanmamıştır. Tramvay ve kampüs içi konum tarifleri öğrenci aktarımına dayanmaktadır.
+
+---
+
 ## Akademik Birim Rehberi
 
 - **Dosya:** `../akademik_birimler.json`
@@ -196,6 +229,7 @@ Bu dosya, SELBot projesinde kullanılan resmî belgelerin, çevrim içi bilgi ka
 - **Bağlantı:** https://selcuk.edu.tr/anasayfa/akademik
 - **İçerik:** Fakülteler, meslek yüksekokulları, yüksekokullar, enstitüler ve konservatuvarın iletişim bilgileri.
 - **Not:** Doğrulanamayan iletişim alanları boş bırakılmıştır. Google Haritalar bağlantıları arama bağlantısı niteliğindedir.
+- **30.11.2026 güncellemesi:** Öğrenci aktarımına dayanan tramvay durağı ve kampüs içi ulaşım tarifleri mevcut konum alanlarına eklenmiştir. Bu tarifler resmî adres veya doğrulanmış harita pini değildir.
 
 ---
 
