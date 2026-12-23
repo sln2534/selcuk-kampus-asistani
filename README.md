@@ -1,6 +1,6 @@
-# Selçuk Üniversitesi Kampüs Asistanı 🎓🤖
+# Kampüs Asistanı – SELBot 🎓🤖
 
-Telegram tabanlı, yapay zekâ destekli öğrenci bilgi botu. Öğrencilerin akademik takvim, sınav/mazeret kuralları, burs, yurt ve kampüs hizmetleriyle ilgili sorularını **resmî, herkese açık belgelere dayanarak** ve **kaynağını göstererek** yanıtlar. Belgelerde cevap yoksa uydurmaz, ilgili birime yönlendirir.
+Selçuk Üniversitesi öğrencileri için Telegram tabanlı, yapay zekâ destekli bilgi botu. Öğrencilerin akademik takvim, sınav/mazeret kuralları, burs, yurt ve kampüs hizmetleriyle ilgili sorularını **resmî, herkese açık belgelere dayanarak** ve **kaynağını göstererek** yanıtlar. Belgelerde cevap yoksa uydurmaz, ilgili birime yönlendirir.
 
 > Topluma Hizmet Uygulamaları dersi projesi · Selçuk Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği · Danışman: Prof. Dr. Nurettin Doğan
 >
@@ -36,7 +36,7 @@ Telegram tabanlı, yapay zekâ destekli öğrenci bilgi botu. Öğrencilerin aka
 Gerekenler: Python 3.11+, Git. İsteğe bağlı: Docker Desktop.
 
 ```bash
-git clone https://github.com/<kullanici>/selcuk-kampus-asistani.git
+git clone https://github.com/sln2534/selcuk-kampus-asistani.git
 cd selcuk-kampus-asistani
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
@@ -46,8 +46,8 @@ cp .env.example .env      # Windows: copy .env.example .env
 
 `.env` dosyasını doldurun:
 1. **TELEGRAM_BOT_TOKEN**: Telegram'da [@BotFather](https://t.me/BotFather) → `/newbot` → token'ı kopyalayın.
-2. **GEMINI_API_KEY**: [Google AI Studio](https://aistudio.google.com/apikey) → *Create API key* (ücretsiz).
-3. **GEMINI_MODEL**: AI Studio'da ücretsiz katmandaki güncel Flash modelinin adını yazın. (Teklifteki Gemini 1.5 Flash artık kullanımda değil.)
+2. **GEMINI_API_KEY**: [Google AI Studio](https://aistudio.google.com/apikey) → *Create API key* (ücretli kullanım için Google Cloud faturalandırmasını bağlayın; ücretsiz katman yalnızca deneme içindir, kota ve yavaşlık sorunu çıkarabilir).
+3. **GEMINI_MODEL**: Kullanılacak güncel Gemini Flash-Lite sınıfı modelin adını yazın. (Teklifteki Gemini 1.5 Flash artık kullanımda değil.)
 
 ## Çalıştırma
 
@@ -74,17 +74,20 @@ curl http://localhost:8000/stats            # anonim kullanım özeti
 
 ## Başarı ölçütleri
 
-| Ölçüt | Hedef | Ölçüm |
-|---|---|---|
-| Aktif kullanıcı | 50–100 | `/stats` anonim sayaç |
-| Doğru yanıt oranı | %80+ | `eval/run_eval.py` (30+ soru) |
-| Yanıt süresi | < 5 sn | `/stats`, sistem logları |
-| Memnuniyet | 4+/5 | Pilot sonu anketi |
+| Ölçüt | Hedef | Gerçekleşen | Ölçüm yöntemi |
+|---|---|---|---|
+| Aktif kullanıcı | 50–100 | 22 kişilik kapalı beta ve ders içi deneme (hedefin altında) | `/stats` anonim sayaç, beta formu |
+| Doğru yanıt oranı | %80+ | %96,2 (belgesi olan sorular) | `eval/run_eval.py` (50 soruluk altın set) |
+| Yanıt süresi | < 5 sn | 2,9 sn ortalama | `eval/run_eval.py` |
+| Memnuniyet | 4+/5 | 4,33/5 (21 yanıt) | Beta geri bildirim formu |
+
+Ayrıntılar için proje raporuna bakınız.
 
 ## Etik ve KVKK
 
 - Yalnızca üniversitenin web sitesinde herkese açık belgeler kullanılır.
 - Kullanıcı kimliği, adı, telefon numarası veya konumu kaydedilmez. Aktif kullanıcı sayımı için Telegram ID'si günlük değişen tuzla tek yönlü özetlenir.
+- Aydınlatma metninin tam hâli: [docs/KVKK.md](docs/KVKK.md)
 - `.env` (token ve anahtarlar) hiçbir zaman GitHub'a yüklenmez.
 
 ## Ekip
